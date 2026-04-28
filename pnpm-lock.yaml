@@ -4,13 +4,18 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  '@opentelemetry/api':
+    hash: 67dea03391a8f0ac55baa91080ef0602cfcb55f09a26a25a1a9373bab11fd8f8
+    path: patches/@opentelemetry__api.patch
+
 importers:
 
   .:
     dependencies:
       '@opentelemetry/api':
         specifier: 1.9.1
-        version: 1.9.1
+        version: 1.9.1(patch_hash=67dea03391a8f0ac55baa91080ef0602cfcb55f09a26a25a1a9373bab11fd8f8)
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^4.20260426.1
@@ -719,7 +724,7 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@opentelemetry/api@1.9.1': {}
+  '@opentelemetry/api@1.9.1(patch_hash=67dea03391a8f0ac55baa91080ef0602cfcb55f09a26a25a1a9373bab11fd8f8)': {}
 
   '@poppinss/colors@4.1.6':
     dependencies:

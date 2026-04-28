@@ -10,5 +10,5 @@ pnpm wrangler deploy --dry-run
 Output:
 
 ```
-Total Upload: 113.30 KiB / gzip: 17.53 KiB
+Total Upload: 45.99 KiB / gzip: 10.16 KiB
 ```

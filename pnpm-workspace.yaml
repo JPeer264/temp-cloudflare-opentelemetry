@@ -1,0 +1,2 @@
+patchedDependencies:
+  '@opentelemetry/api': patches/@opentelemetry__api.patch

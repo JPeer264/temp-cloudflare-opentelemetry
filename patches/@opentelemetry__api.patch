@@ -1,0 +1,19 @@
+diff --git a/package.json b/package.json
+index 1fae1b75719fbd38180d7f7dcd0d7822e7a8e8f0..2da394183c248046af8ef09a8fe1e5aae4354273 100644
+--- a/package.json
++++ b/package.json
+@@ -10,12 +10,14 @@
+     ".": {
+       "esnext": "./build/esnext/index.js",
+       "module": "./build/esm/index.js",
++      "workerd": "./build/esm/index.js",
+       "types": "./build/src/index.d.ts",
+       "default": "./build/src/index.js"
+     },
+     "./experimental": {
+       "esnext": "./build/esnext/experimental/index.js",
+       "module": "./build/esm/experimental/index.js",
++      "workerd": "./build/esm/experimental/index.js",
+       "types": "./build/src/experimental/index.d.ts",
+       "default": "./build/src/experimental/index.js"
+     }
